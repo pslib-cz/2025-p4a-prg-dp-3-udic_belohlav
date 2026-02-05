@@ -1,0 +1,14 @@
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/bin/Debug/net8.0/Dp3WorldSimulation
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/bin/Debug/net8.0/Dp3WorldSimulation.deps.json
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/bin/Debug/net8.0/Dp3WorldSimulation.runtimeconfig.json
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/bin/Debug/net8.0/Dp3WorldSimulation.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/bin/Debug/net8.0/Dp3WorldSimulation.pdb
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.GeneratedMSBuildEditorConfig.editorconfig
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.AssemblyInfoInputs.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.AssemblyInfo.cs
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.csproj.CoreCompileInputs.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/refint/Dp3WorldSimulation.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.pdb
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/Dp3WorldSimulation.genruntimeconfig.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-3-udic_belohlav/src/Dp3WorldSimulation/obj/Debug/net8.0/ref/Dp3WorldSimulation.dll
